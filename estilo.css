@@ -1,0 +1,10 @@
+body { margin: 0; background: #14110f; color: #ece4d6; font: 17px/1.6 Georgia, "Times New Roman", serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+header { display: flex; align-items: center; gap: 18px; margin-bottom: 32px; }
+header img { width: 72px; height: 72px; border-radius: 50%; }
+h1 { font-size: 30px; margin: 0; letter-spacing: .04em; }
+h2 { font-size: 20px; margin-top: 36px; color: #d9b25f; }
+a { color: #d9b25f; }
+nav { margin-top: 40px; font-size: 15px; opacity: .8; }
+nav a { margin-right: 18px; }
+.suave { opacity: .75; font-size: 15px; }
